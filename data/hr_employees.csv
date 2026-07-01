@@ -1,0 +1,17 @@
+Employee_ID,Name,Age,Gender,Department,Job_Role,Education,Joining_Date,Experience_Years,Salary,Monthly_Income,Performance_Rating,Job_Satisfaction,Work_Life_Balance,Attrition
+1,"Rahul Sharma",28,Male,Sales,"Sales Executive",Graduate,2020-03-15,3,360000,30000,3,4,3,No
+2,"Priya Singh",32,Female,HR,"HR Manager","Post Graduate",2018-06-01,6,600000,50000,4,3,4,No
+3,"Amit Kumar",25,Male,IT,"Software Developer",Graduate,2022-01-10,2,480000,40000,3,2,3,Yes
+4,"Sneha Patel",35,Female,Finance,"Finance Analyst","Post Graduate",2016-09-20,8,720000,60000,5,4,4,No
+5,"Vikram Mehta",29,Male,Sales,"Sales Manager",Graduate,2019-04-12,5,540000,45000,4,3,3,No
+6,"Anjali Gupta",27,Female,IT,"Data Analyst","Post Graduate",2021-07-05,3,420000,35000,3,4,3,No
+7,"Rohit Verma",31,Male,Operations,"Operations Manager",Graduate,2017-11-30,7,660000,55000,4,2,2,Yes
+8,"Pooja Yadav",24,Female,HR,"HR Executive",Graduate,2022-08-15,1,300000,25000,2,3,4,Yes
+9,"Suresh Joshi",38,Male,Finance,"Finance Manager","Post Graduate",2014-02-28,10,900000,75000,5,4,3,No
+10,"Neha Sharma",26,Female,Sales,"Sales Executive",Graduate,2021-05-20,2,330000,27500,3,3,3,No
+11,"Deepak Tiwari",33,Male,IT,"IT Manager","Post Graduate",2016-03-10,8,780000,65000,4,4,4,No
+12,"Kavita Nair",30,Female,Operations,"Operations Executive",Graduate,2019-09-01,5,450000,37500,3,2,2,Yes
+13,"Manoj Pandey",36,Male,Finance,"Senior Analyst","Post Graduate",2015-07-15,9,840000,70000,5,4,4,No
+14,"Ritu Khanna",28,Female,IT,"Software Developer",Graduate,2020-11-25,3,456000,38000,3,3,3,No
+15,"Arjun Malhotra",27,Male,Sales,"Sales Executive",Graduate,2021-02-14,2,312000,26000,2,2,3,Yes
+16,"Niraj kumar Pandey",27,Male,IT,"Senior Analyst","Post Graduate",1999-06-20,3,35000,30000,5,4,5,Yes
